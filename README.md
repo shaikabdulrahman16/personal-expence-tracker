@@ -30,4 +30,4 @@ An expense tracking application with data visualization - developed using React,
 ![sigup](https://user-images.githubusercontent.com/83963913/205893698-79a544ac-00be-4dd9-b0dc-96a969c24e6a.png)
 <img width="1600" height="757" alt="WhatsApp Image 2026-12-17 at 1 34 15 PM" src="https://github.com/user-attachments/assets/8b38857a-7d9c-46ad-8849-cff2a7b975cb" />
 
-                                                                                                    Shaik Abdul Rahman
+                                                                   Shaik Abdul Rahman
